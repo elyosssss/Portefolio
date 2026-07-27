@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirection vers le Portfolio...</title>
+    
+    <meta http-equiv="refresh" content="0; url=accueil.html">
+
+    <style>
+        /* Un petit style propre au cas où la page s'affiche une demi-seconde */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f2f0eb; /* La même couleur que ton fond */
+            color: #0b1521;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        a {
+            color: #c91c1c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <p>Redirection en cours vers l'accueil du portfolio...<br>
+    <small>Si vous n'êtes pas redirigé automatiquement, <a href="accueil.html">cliquez ici</a>.</small></p>
+
+    <script>
+        window.location.replace("accueil.html");
+    </script>
+
+</body>
+</html>
